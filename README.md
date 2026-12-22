@@ -61,18 +61,18 @@ MyDoIt! is coming to Google Play.
 
 - **The app: 99p**, a one-off purchase with no subscription. It works on its own,
   with no Home Assistant needed.
-- **Pro upgrade: 99p**, one-off. Syncs your lists with your own Home Assistant, using
+- **Pro upgrade: £1.99**, one-off. Syncs your lists with your own Home Assistant, using
   the free [MyDoIt! integration](https://github.com/ChrisMarriott38/MyDoIt-ha).
 
-### Where your 99p goes
+### Where your money goes
 
-| | |
-|---|---|
-| You pay | **99p** |
-| VAT (included in the price) | −16.5p |
-| Google Play's cut (25%) | −20.6p |
-| Income tax and National Insurance | −16p to −26p |
-| **What reaches the developer** | **36–46p** |
+| | The app | Pro upgrade |
+|---|---|---|
+| You pay | **99p** | **£1.99** |
+| VAT (included in the price) | −16.5p | −33p |
+| Google Play's cut (25%) | −20.6p | −41p |
+| Income tax and National Insurance | −16p to −26p | −32p to −52p |
+| **What reaches the developer** | **36–46p** | **72–92p** |
 
 Only about a third to a half of each purchase reaches the person making MyDoIt!, so
 every sale genuinely helps.
@@ -84,8 +84,9 @@ and open source.
 
 MyDoIt! starts on Android. An iPhone version would come later, if there's enough
 interest to cover Apple's yearly developer fee of about £79. After VAT and Apple's
-cut, about 70p of each 99p sale is left (before income tax), so that's about 113
-iPhone sales every year just to break even. The vote has the full sums.
+cut, about 70p of each 99p app sale and £1.41 of each Pro upgrade is left (before
+income tax). That's about 38 iPhone customers a year buying both, just to break even.
+The vote has the full sums.
 
 **Want it on iPhone? [Vote with a 👍 here](https://github.com/ChrisMarriott38/MyDoIt-app/issues/3).**
 
