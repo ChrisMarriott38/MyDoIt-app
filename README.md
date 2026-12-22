@@ -67,6 +67,17 @@ MyDoIt! is coming to Google Play.
 Buying the app is how you support the project. The Home Assistant integration is free
 and open source.
 
+## iPhone?
+
+MyDoIt! starts on Android. An iPhone version would come later, if there's enough
+interest to cover Apple's yearly developer fee. If you'd like one,
+[say so here](https://github.com/ChrisMarriott38/MyDoIt-app/issues/new?template=feature_request.yml&title=iPhone+version),
+or add a 👍 to the existing request.
+
+On an iPhone today, the free [MyDoIt! Home Assistant integration](https://github.com/ChrisMarriott38/MyDoIt-ha)
+works in the Home Assistant app, and its built-in web app can be added to your home
+screen from Safari.
+
 ## Report a problem or suggest something
 
 [Open an issue](https://github.com/ChrisMarriott38/MyDoIt-app/issues/new/choose).
