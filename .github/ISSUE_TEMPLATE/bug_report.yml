@@ -1,0 +1,46 @@
+name: Bug report
+description: Something in the MyDoIt! app isn't working
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. This page is public, so please don't include access tokens, your Home Assistant address, or the contents of private tasks.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: App version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+      placeholder: "Pixel 8, Android 16"
+  - type: dropdown
+    id: sync
+    attributes:
+      label: Do you sync with Home Assistant?
+      options:
+        - "No, the app only"
+        - "Yes"
+    validations:
+      required: true
+  - type: input
+    id: ha
+    attributes:
+      label: MyDoIt! integration version (if you sync)
+      description: Shown at the bottom of MyDoIt! → Settings in Home Assistant.
+  - type: textarea
+    id: screens
+    attributes:
+      label: Screenshots
+      description: Drag images in here. Blur anything private first.

@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest something for the MyDoIt! app
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: Describe what you'd like to do, and why it would help.
+    validations:
+      required: true
+  - type: textarea
+    id: todo
+    attributes:
+      label: Did Microsoft To Do do this?
+      description: If so, how did it work there? Screenshots help.
