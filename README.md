@@ -71,11 +71,11 @@ MyDoIt! is coming to Google Play.
 | You pay | **99p** |
 | VAT (included in the price) | −16.5p |
 | Google Play's cut (25%) | −20.6p |
-| Income tax and National Insurance | about −16p |
-| **What reaches the developer** | **about 46p** |
+| Income tax and National Insurance | −16p to −26p |
+| **What reaches the developer** | **36–46p** |
 
-Only about half of each purchase reaches the person making MyDoIt!, so every sale
-genuinely helps.
+Only about a third to a half of each purchase reaches the person making MyDoIt!, so
+every sale genuinely helps.
 
 Buying the app is how you support the project. The Home Assistant integration is free
 and open source.
