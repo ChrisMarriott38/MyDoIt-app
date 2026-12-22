@@ -147,7 +147,7 @@ explain the change in the app before it applies.
 
 ## Contact
 
-- Questions about privacy: use the developer email address shown on the MyDoIt!
-  page in Google Play, or
-- [open an issue on GitHub](https://github.com/ChrisMarriott38/MyDoIt-app/issues).
+- Email: **[mydoit@chrismarriott.com](mailto:mydoit@chrismarriott.com)**, for privacy
+  questions or anything you'd rather not post in public.
+- Or [open an issue on GitHub](https://github.com/ChrisMarriott38/MyDoIt-app/issues).
   Please don't post anything private there, as it's public.

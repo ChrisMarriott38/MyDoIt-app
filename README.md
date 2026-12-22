@@ -102,6 +102,8 @@ Pick **Bug report** or **Feature request** and fill in the form.
 This page is public, so please don't include access tokens, your Home Assistant
 address, or the contents of private tasks.
 
+For anything private, email [mydoit@chrismarriott.com](mailto:mydoit@chrismarriott.com).
+
 Problems with the Home Assistant side go in the
 [integration's tracker](https://github.com/ChrisMarriott38/MyDoIt-ha/issues).
 
