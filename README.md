@@ -64,6 +64,19 @@ MyDoIt! is coming to Google Play.
 - **Pro upgrade: 99p**, one-off. Syncs your lists with your own Home Assistant, using
   the free [MyDoIt! integration](https://github.com/ChrisMarriott38/MyDoIt-ha).
 
+### Where your 99p goes
+
+| | |
+|---|---|
+| You pay | **99p** |
+| VAT (included in the price) | −16.5p |
+| Google Play's cut (25%) | −20.6p |
+| Income tax and National Insurance | about −16p |
+| **What reaches the developer** | **about 46p** |
+
+Only about half of each purchase reaches the person making MyDoIt!, so every sale
+genuinely helps.
+
 Buying the app is how you support the project. The Home Assistant integration is free
 and open source.
 
