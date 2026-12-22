@@ -70,8 +70,9 @@ and open source.
 ## iPhone?
 
 MyDoIt! starts on Android. An iPhone version would come later, if there's enough
-interest to cover Apple's yearly developer fee of about £79. After VAT and the store's
-cut, about 70p of each 99p sale reaches the project, so that's about 113 sales every year.
+interest to cover Apple's yearly developer fee of about £79. After VAT and Apple's
+cut, about 70p of each 99p sale is left (before income tax), so that's about 113
+iPhone sales every year just to break even. The vote has the full sums.
 
 **Want it on iPhone? [Vote with a 👍 here](https://github.com/ChrisMarriott38/MyDoIt-app/issues/3).**
 
