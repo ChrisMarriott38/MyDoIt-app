@@ -70,9 +70,10 @@ and open source.
 ## iPhone?
 
 MyDoIt! starts on Android. An iPhone version would come later, if there's enough
-interest to cover Apple's yearly developer fee. If you'd like one,
-[say so here](https://github.com/ChrisMarriott38/MyDoIt-app/issues/new?template=feature_request.yml&title=iPhone+version),
-or add a 👍 to the existing request.
+interest to cover Apple's yearly developer fee of about £79. After VAT and the store's
+cut, about 70p of each 99p sale reaches the project, so that's about 113 sales every year.
+
+**Want it on iPhone? [Vote with a 👍 here](https://github.com/ChrisMarriott38/MyDoIt-app/issues/3).**
 
 On an iPhone today, the free [MyDoIt! Home Assistant integration](https://github.com/ChrisMarriott38/MyDoIt-ha)
 works in the Home Assistant app, and its built-in web app can be added to your home
