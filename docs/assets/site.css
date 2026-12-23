@@ -1,0 +1,17 @@
+@font-face{font-family:'Patrick Hand';src:url(fonts/patrick-hand.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-500.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-600.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-700.woff2) format('woff2');font-weight:700;font-display:swap}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#FBF7EC}
+a{color:#1F4FC4}a:hover{color:#163A92}
+a:focus-visible,button:focus-visible{outline:3px solid #F2A541;outline-offset:3px}
+h1,h2,h3{font-family:'Patrick Hand',cursive;font-weight:400;margin:0}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+img{max-width:100%}
+.skip{position:absolute;left:-999px;top:8px;background:#1B2A4E;color:#fff;padding:10px 16px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+@media (max-width:640px){h1{font-size:46px!important}h2{font-size:38px!important}}
